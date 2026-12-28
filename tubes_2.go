@@ -16,11 +16,17 @@ func main() {
 		total = 0
 		menu = 0
 
-		fmt.Print("\nNama pelanggan (tanpa spasi): ")
-		fmt.Scanln(&nama)
+		nama = ""
+		for nama == "" {
+			fmt.Print("Nama pelanggan (tanpa spasi): ")
+			fmt.Scanln(&nama)
+		}
 
-		fmt.Print("Member? (y/n): ")
-		fmt.Scanln(&jawabMember)
+		jawabMember = ""
+		for jawabMember == "" {
+			fmt.Print("Member? (y/n): ")
+			fmt.Scanln(&jawabMember)
+		}
 
 		if jawabMember == "y" || jawabMember == "Y" {
 			isMember = true
